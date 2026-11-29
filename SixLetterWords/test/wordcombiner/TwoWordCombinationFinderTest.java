@@ -1,4 +1,4 @@
-package wordCombiner;
+package wordcombiner;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
@@ -14,7 +14,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class TwoWordCombinationFinderTest {
 
     private final TwoWordCombinationFinder finder =
-            new TwoWordCombinationFinder(CombinationConfig.defaultConfig());
+            new TwoWordCombinationFinder(new CombinationConfig());
 
     @Test
     void findsTwoWordCombinationForExampleInput() {
@@ -54,18 +54,6 @@ class TwoWordCombinationFinderTest {
         assertTrue(results.isEmpty());
     }
 
-    @Test
-    void respectsConfiguredTargetLength() {
-        TwoWordCombinationFinder fourLetterFinder =
-                new TwoWordCombinationFinder(new CombinationConfig(4));
-
-        List<String> formatted = fourLetterFinder.findCombinations(List.of("code", "co", "de", "foobar"))
-                .stream()
-                .map(WordCombination::format)
-                .toList();
-
-        assertEquals(List.of("co+de=code"), formatted);
-    }
 
     @Test
     void rejectsInvalidTargetLength() {

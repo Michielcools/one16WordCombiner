@@ -1,4 +1,4 @@
-package wordCombiner;
+package wordcombiner;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Objects;
 import java.util.Set;
 
-public final class TwoWordCombinationFinder {
+public final class TwoWordCombinationFinder implements CombinationFinder {
 
     private final CombinationConfig config;
 

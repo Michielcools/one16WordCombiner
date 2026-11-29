@@ -1,4 +1,4 @@
-package wordCombiner;
+package wordcombiner;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
