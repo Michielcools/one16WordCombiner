@@ -8,7 +8,7 @@ Supports both **CLI execution** and a built-in **HTTP API** (`POST /api/file`), 
 
 ## Quick Start (Pre-compiled JAR)
 
-Download **`wordCombinationApp.jar`** from the [GitHub Releases](../../releases) page—no compilation required. Requires **Java 17 or higher**.
+Download **`wordCombinationApp.jar`** from the [GitHub Releases](https://github.com/Michielcools/one16WordCombiner/releases/tag/v1.0) page—no compilation required. Requires **Java 17 or higher**.
 
 ### 1. Run via CLI
 
