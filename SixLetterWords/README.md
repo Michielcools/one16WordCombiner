@@ -13,13 +13,13 @@ Download **`wordCombinationApp.jar`** from the [GitHub Releases](https://github.
 ### 1. Run via CLI
 
 ```bash
-java -jar wordCombinationApp.jar input/input.txt
+java -jar wordCombinationApp.jar input.txt
 ```
 
 Specify a custom maximum number of combined words (default is `2`):
 
 ```bash
-java -jar wordCombinationApp.jar input/input.txt 3
+java -jar wordCombinationApp.jar input.txt 3
 ```
 
 ### 2. Run as an HTTP API Server
@@ -35,13 +35,13 @@ Send an input file using `curl` and append the results to `output.txt`:
 **Linux / macOS / Git Bash:**
 ```bash
 curl --request POST 'http://localhost:8080/api/file?maxCombinationLength=3' \
-  --data-binary '@input/input.txt' \
+  --data-binary '@input.txt' \
   --header "Content-Type: text/plain" >> output.txt
 ```
 
 **Windows (`cmd.exe`):**
 ```cmd
-curl.exe --request POST "http://localhost:8080/api/file?maxCombinationLength=3" --data-binary "@input/input.txt" --header "Content-Type: text/plain" >> output.txt
+curl.exe --request POST "http://localhost:8080/api/file?maxCombinationLength=3" --data-binary "@input.txt" --header "Content-Type: text/plain" >> output.txt
 ```
 
 > **Note:** Use `--data-binary` (rather than `--data`) so `curl` preserves line breaks between words.
